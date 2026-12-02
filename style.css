@@ -1,3 +1,13 @@
+/* Project 4 (Step 2C): mobile fixes */
+/* Include padding and borders in each element's width */
+* { box-sizing: border-box; }
+
+/* Images never grow wider than the box they sit in */
+img { max-width: 100%; height: auto; }
+
+/* The main wrapper shrinks on small screens but stops growing at 960px */
+main { width: 90%; max-width: 960px; margin: 0 auto; }
+
 /* Colors match Jim:shark blue, darker fin blue, white belly, red sweatband */
 * {
   box-sizing: border-box;
@@ -36,7 +46,8 @@ footer {
 /* ---------- Pet image + speech bubble ---------- */
 .pet-image-container {
   float: left;
-  width: 320px;
+  width: 100%;
+  max-width: 320px; /* was width: 320px (fixed), now it can shrink on phones */
   padding: 10px;
   text-align: center;
 }
@@ -59,7 +70,8 @@ footer {
 /* ---------- Dashboard ---------- */
 .dashboard {
   float: left;
-  width: 320px;
+  width: 100%;
+  max-width: 320px; /* was width: 320px (fixed), now it can shrink on phones */
   padding: 20px;
   margin-top: 10px;
   margin-bottom: 25px;
@@ -112,7 +124,7 @@ footer {
 #load-data {
   clear: both; /* goes below the floated buttons */
   display: block;
-  width: 260px;
+  width: 100%;
   padding: 8px 0;
   font-size: 15px;
   color: #ffffff;
