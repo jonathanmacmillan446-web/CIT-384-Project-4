@@ -174,3 +174,19 @@ function hopPet(height) {
   //   Exercise -> hopPet('-25px')  medium hop
   //   Play     -> hopPet('-40px')  big hop
 }
+
+
+// Project 4: AJAX request for data.json (Step 1B)
+// When the button is clicked, run this function
+document.querySelector('#load-data').addEventListener('click', async () => {
+  const output = document.querySelector('#data-output');
+
+  try {
+    const response = await fetch('data.json'); // ask the server for the file
+    const data = await response.json(); // turn the JSON text into a JavaScript object
+    output.textContent = data.message + ' - ' + data.author; // show the message (and the author, optional challenge) on the page
+  } catch (error) {
+    // If anything goes wrong (file missing, network down), show this instead
+    output.textContent = 'Sorry, the data could not be loaded.';
+  }
+});

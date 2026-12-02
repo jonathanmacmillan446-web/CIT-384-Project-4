@@ -107,3 +107,27 @@ footer {
   background-color: #3e5a73;
   border-bottom: 4px solid #a83232;
 }
+
+/* ---------- Project 4: Load data button ---------- */
+#load-data {
+  clear: both; /* goes below the floated buttons */
+  display: block;
+  width: 260px;
+  padding: 8px 0;
+  font-size: 15px;
+  color: #ffffff;
+  background-color: #4a6a87;
+  border: none;
+  border-bottom: 4px solid #d64545;
+  cursor: pointer;
+}
+
+#load-data:hover {
+  background-color: #3e5a73;
+  border-bottom: 4px solid #a83232;
+}
+
+#data-output {
+  font-weight: bold;
+  color: #3e5a73;
+}
